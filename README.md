@@ -71,7 +71,7 @@ node qa-audit.mjs   # Verifies WCAG contrast ratios, heading hierarchy, alt attr
 
 Alongside the charity websites, I build small open-source utilities for my own daily coding workflow:
 
-- **[Devlog Timer](https://github.com/draarivpatel-ui/devlog-timer)** ([live app](https://aariv.me/devlog-timer/)) — Stardance chronograph & devlog workbench with a 10-hour SVG radial cap dial, Pomodoro sprints with Web Audio synthesized chimes, timestamped commit-split notes, and a live Markdown compiler.
+- **[Devlog Timer](https://github.com/draarivpatel-ui/devlog-timer)** ([live app](https://aariv.xyz/devlog-timer/)) — Stardance chronograph & devlog workbench with a 10-hour SVG radial cap dial, Pomodoro sprints with Web Audio synthesized chimes, timestamped commit-split notes, and a live Markdown compiler.
 - **[Regatta](https://github.com/draarivpatel-ui/regatta)** — Native macOS workspace manager for isolating parallel Git worktrees with repository safety rails.
 - **[wasitme](https://github.com/draarivpatel-ui/wasitme)** — Local diff-timeline inspector that reconstructs file-by-file authorship and session history across local repositories.
 - **[armillary](https://github.com/draarivpatel-ui/armillary)** — Offline-first macOS archive that indexes local terminal and editor transcripts in SQLite FTS5.
